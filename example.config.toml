@@ -112,6 +112,7 @@ ignore_static = [
   "reverse_sailors_percentage",
 ]
 
+# For use by the 'gen_modifiers' subcommand
 [gen_modifiers]
 
 # List of paths to 'estates' folders to parse for estates.
@@ -119,7 +120,7 @@ ignore_static = [
 # Used in the generation of <estate> variable modifiers.
 estates = [
   "C:/Steam/steamapps/common/Europa Universalis IV/common/estates",
-  "./source_mod/common/factions",
+  "./source_mod/common/estates",
 ]
 
 # List of paths to 'factions' folders to parse for factions.
